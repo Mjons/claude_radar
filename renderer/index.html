@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+<title>Claude Radar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" class="card">
+  <header id="head">
+    <span id="beacon" class="beacon k-idle"></span>
+    <span class="name">Claude Radar</span>
+    <span id="counts" class="counts"></span>
+    <button id="btn-collapse" class="hbtn" title="Collapse / expand" aria-label="Collapse or expand">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button id="btn-menu" class="hbtn" title="Menu" aria-label="Menu">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="3.5" cy="8" r="1.3" fill="currentColor"/><circle cx="8" cy="8" r="1.3" fill="currentColor"/><circle cx="12.5" cy="8" r="1.3" fill="currentColor"/></svg>
+    </button>
+  </header>
+  <main id="list"></main>
+  <footer id="foot" hidden></footer>
+</div>
+<script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "claude-radar",
+  "version": "1.2.0",
+  "description": "Always-on-top widget that shows every active Claude Code session and floats the ones that need you to the top.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "test": "node test/run.js",
+    "hooks:install": "node install.js",
+    "hooks:remove": "node install.js --uninstall",
+    "hooks:status": "node install.js --status"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}
